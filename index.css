@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.explore-deals {
+    background-color: #f5f7fa;
+    margin: 10px;
+}
+
+.offer-page {
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.offer-img-page {
+    height: 100%;
+    width: 100%;
+    padding: 5px;
+    border-radius: 20px;
+
+}
+
+h1 {
+    color: #183b56;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+h2 {
+    font-size: 20px;
+    text-align: center;
+}
+
+h3 {
+    color: #ff9f00;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.festive-offer-imgTv {
+    border-radius: 40px;
+    padding: 10px;
+    height: 100%;
+    width: 100%;
+}
+
+.festive-offers-pages {
+    margin-top: 50px;
+
+}
+
+.bi {
+    color: #ff9f00;
+
+}
+
+.frisr-page {
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.second-page {
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.third-page {
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 30px;
+
+}
